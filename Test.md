@@ -1,3 +1,3 @@
 * [ ] item
-* [ ] item 2
+* [x] item 2
 * [ ] item 3
