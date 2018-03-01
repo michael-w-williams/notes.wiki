@@ -48,7 +48,7 @@ The problem appears to be caused by cached intermediate images stored on your sy
 3. `docker rmi $(docker images -a -q)` 
     * Removes any normal images.
 
-After running these two commands, your cached images should be gone.
+After running these commands, your cached images should be gone.
 
 Running the original command should now work.
 
